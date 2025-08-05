@@ -1,0 +1,160 @@
+
+/* ------------- */
+/* setion-1  */
+/* ------------- */
+.sec1Content{
+    background-image: url(../img/blog/p1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 40vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.sec1Content h2,
+.sec1Content p
+{
+    color: #fff;
+
+}
+/* --------------------- */
+/* section-2 articles  */
+/* --------------------- */
+.article {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 15rem 15rem 0rem;
+    position: relative;
+
+
+}
+.articleImg{
+    position: relative;
+
+}
+.article img {
+    width: 28rem;
+    height: 30rem;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    
+}
+.article h2 {
+    position: absolute;
+    top: -10%;
+    left: 50%;
+    transform: translate(-50%, 0);
+    color:#c9cbce ;
+    font-size:7rem;
+}
+
+.details{
+    width: 80%;
+    margin-left: 2.4rem;
+
+}
+.details a {
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #000000;
+    position: relative;
+    cursor: pointer;
+}
+.details a::after {
+    content: "";
+    position: absolute;
+    width: 5rem;
+    height: 0.3rem;
+    background-color: #000000;
+    bottom: 0.5rem;
+    left: 110%;
+    border: transparent;
+    border-radius: 0.5rem;
+}
+.details p {
+    line-height: 2.5rem;
+}
+
+
+
+.section-7{
+    margin-top: 15rem;
+}
+ .scroll {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 8rem;
+}
+
+ .scroll a {
+    text-decoration: none;
+    color: #fff;
+    padding: 1.5rem 2rem;
+    border-radius: 0.4rem;
+    margin-right: 0.4rem;
+    background-color: #088178;
+}
+.section-7{
+    margin-top: 4rem;
+}
+@media screen and (max-width: 1400px) {
+    .sec1Content{
+        height: 100vh;
+    }
+    .sec1Content h2
+     {
+        font-size: 12.4rem;
+    }
+    .sec1Content p {
+        font-size: 2rem;
+        margin-top: 4rem;
+    }
+    
+    
+    
+    
+    .article {
+        flex-direction: column;
+        align-items: center;
+        padding: 20rem 5rem 0rem;
+    }
+    .articleImg img {
+        width: 80rem;
+        height: 82rem;
+    }
+    .article h2 {
+        font-size: 16rem;
+    }
+    .details {
+        margin-top: 4rem;
+        width:55%;
+        text-align: center;
+    }
+    .details a {
+        font-size: 2.2rem;
+        margin-top: 2.4rem;
+        padding-top: 2rem;
+
+    }
+    .details p {
+        font-size: 2.4rem;
+        line-height: 3.5rem;
+        min-width: 10px;
+        padding-top: 2rem;
+
+    }
+    .details h3{
+        font-size: 3.4rem;
+        margin-top: 1rem;
+        padding-top: 2rem;
+
+    }
+    
+}

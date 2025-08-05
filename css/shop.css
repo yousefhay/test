@@ -1,0 +1,58 @@
+/* ------------- */
+/* setion-1  */
+/* ------------- */
+.sec1-content{
+    background-image: url(../img/shop/p1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 40vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.sec1-content h2,
+.sec1-content p
+{
+    color: #fff;
+
+}
+/* --------------------- */
+/* section-3 products  */
+/* --------------------- */
+.products .scroll {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.products .scroll a {
+    text-decoration: none;
+    color: #fff;
+    padding: 1.5rem 2rem;
+    border-radius: 0.4rem;
+    margin-right: 0.4rem;
+    background-color: #088178;
+}
+@media screen and (max-width: 1400px) {
+    .products .scroll a {
+        padding: 1rem 1.5rem;
+        font-size: 1.2rem;
+    }
+    .sec1-content{
+        height: 100vh;
+    }
+    .sec1-content h2
+     {
+        font-size: 8.4rem;
+    }
+    .sec1-content p {
+        font-size: 3rem;
+        margin-top: 4rem;
+    }
+    
+}
